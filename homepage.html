@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multiple Nutrition | Home</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+body{
+    background:#f5f5f5;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    flex-wrap:wrap;
+}
+.logo{
+    width:150px;
+}
+nav a{
+    text-decoration:none;
+    margin:15px;
+    color:#333;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#4CAF50;
+}
+.hero{
+    background:linear-gradient(90deg,#4CAF50,#2E7D32);
+    color:#fff;
+    text-align:center;
+    padding:70px 20px;
+}
+.hero h1{
+    font-size:42px;
+}
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+}
+.hero button{
+    padding:12px 30px;
+    border:none;
+    background:#fff;
+    color:#4CAF50;
+    border-radius:5px;
+    cursor:pointer;
+}
+.hero button:hover{
+    background:#e8f5e9;
+}
+.products{
+    padding:40px;
+}
+.products h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+.product-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+.card{
+    background:#fff;
+    width:280px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+}
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+.card h3{
+    text-align:center;
+    margin-top:15px;
+}
+.card p{
+    padding:15px;
+    color:#555;
+    text-align:center;
+}
+.price{
+    color:#4CAF50;
+    font-size:22px;
+    font-weight:bold;
+    text-align:center;
+}
+.card button{
+    display:block;
+    margin:20px auto;
+    padding:10px 25px;
+    background:#4CAF50;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+.card button:hover{
+    background:#388E3C;
+}
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+.about{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px 40px;
+    background:#ffffff;
+    flex-wrap:wrap;
+}
+
+.about-text{
+    width:500px;
+}
+
+.about-text h2{
+    color:#4CAF50;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    margin-bottom:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+.about-text button{
+    background:#4CAF50;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.about-text button:hover{
+    background:#388E3C;
+}
+
+.about-image img{
+    width:400px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+@media(max-width:768px){
+    .about{
+        text-align:center;
+    }
+
+    .about-text{
+        width:100%;
+        margin-bottom:30px;
+    }
+
+    .about-image img{
+        width:90%;
+    }
+}
+.contact{
+    padding:60px 20px;
+    background:#f5f5f5;
+}
+
+.contact h2{
+    text-align:center;
+    color:#4CAF50;
+    margin-bottom:30px;
+    font-size:36px;
+}
+
+.contact-form{
+    max-width:500px;
+    margin:auto;
+    background:#ffffff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form:hover{
+    box-shadow:0 0 15px rgba(0,0,0,0.25);
+}
+
+.contact-form label{
+    margin-top:12px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+    outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#4CAF50;
+}
+
+.contact-form button{
+    margin-top:20px;
+    padding:12px;
+    background:#4CAF50;
+    color:#ffffff;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#388E3C;
+}
+</style>
+</head>
+<body>
+<header>
+<img src="logo.png" class="logo">
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="login_page.html">Login</a>
+</nav>
+</header>
+<section class="hero" id="home">
+<h1>Fuel Your Fitness Journey</h1>
+<p>Premium Supplements for Better Performance & Recovery.</p>
+<button>Shop Now</button>
+</section>
+<section class="products" id="products">
+<h2>Our Products</h2>
+<div class="product-box">
+<div class="card">
+<img src="whey.jpeg" alt="Whey Protein">
+<h3>Whey Protein</h3>
+<p>Supports muscle growth and recovery after workouts.</p>
+<div class="price">₹6,499</div>
+<button>Add to Cart</button>
+</div>
+<div class="card">
+<img src="pre.jpeg" alt="Pre Workout">
+<h3>Pre-Workout</h3>
+<p>Boost energy, endurance and workout focus.</p>
+<div class="price">₹3,499</div>
+<button>Add to Cart</button>
+</div>
+<div class="card">
+<img src="fat.jpeg" alt="Fat Burner">
+<h3>Fat Burner</h3>
+<p>Helps support fat loss and improve metabolism.</p>
+<div class="price">₹1,999</div>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+<section class="about" id="about">
+
+    <div class="about-text">
+        <h2>About Multiple Nutrition</h2>
+
+        <p>
+            Welcome to <b>Multiple Nutrition</b>, your trusted destination for premium fitness supplements.
+            We are committed to providing high-quality products that help you achieve your health and fitness goals.
+        </p>
+
+        <p>
+            Whether you want to build muscle, improve workout performance, or support healthy weight management,
+            our carefully selected range of supplements is designed to deliver effective results.
+        </p>
+
+        <p>
+            Our mission is to make genuine nutrition accessible to everyone while ensuring quality,
+            authenticity, and customer satisfaction.
+        </p>
+
+        <a href="products.html">
+            <button>Explore Products</button>
+        </a>
+
+    </div>
+
+    <div class="about-image">
+        <img src="about.jpg" alt="About Multiple Nutrition">
+    </div>
+
+</section>
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<form action="contact.php" method="POST" class="contact-form">
+
+<label for="name">Full Name</label>
+<input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+<label for="mobile">Mobile Number</label>
+<input type="tel" id="mobile" name="mobile" placeholder="Enter your mobile number" required>
+
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+<footer>
+<p>© 2026 Multiple Nutrition | Eat Clean • Train Hard • Stay Strong</p>
+</footer>
+</body>
+</html>

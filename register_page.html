@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register on Multiple Nutrition</title>
+    <style>
+        main{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        header{
+            padding: 5px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .logo{
+            width: 150px;
+            height: auto;
+        }
+        .rgst{
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            margin: auto;
+            width: 300px;
+        }
+        .rgst:hover{
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+        }
+        button{
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #4CAF50;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <section class="hedr">
+            <img src="logo.png" alt="Multiple Nutrition Logo" class="logo">
+        </section>
+    </header>
+    <main>
+        <form class="rgst" action="register.php" method="POST">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile" required><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br>
+            <button type="submit" >Register</button>
+            <p align="center" style="margin-top: 10px;">
+                Already have an account? <a href="login_page.html">Login here</a>
+            </p>
+        </form>
+    </main>
+</body>
+</html>

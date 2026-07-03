@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login to Multiple Nutrition</title>
+    <style>
+        .hedr{
+            display: flex;
+            padding: 5px;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo{
+            width: 150px;
+            height: auto;
+        }
+        body{
+            background-color: #ffffff;
+        }
+        .lgin{
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            margin: auto;
+        }
+        .lgin:hover{
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+        .remember{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+        .btn{
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover{
+            background-color: #4CAF50;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <section class="hedr">
+            <img src="logo.png" alt="Multiple Nutrition Logo" class="logo">
+        </section>
+    </header>
+    <main>
+        <section class="login-section">
+            <div class="lgin">
+            <p align="center">Please login to Your Account</p><br>
+
+            <form action="/login" method="post">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required><br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required><br>
+                <div class="remember"><div>
+                <label for="remember">Remember Me:</label>
+                <input type="checkbox" name="remember" id="remember">
+                </div>
+
+                <a href="/forgot-password">Forgot Password?</a>
+                </div><br>
+                <button type="submit" class="btn">Login</button>
+                <p align="center" id="acc">Don't have an account?<br> <a href="register_page.html">Register here</a></p>
+            </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
